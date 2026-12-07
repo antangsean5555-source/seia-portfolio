@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | SEIA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page dark-mode">
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            SEIA<span></span>
+        </a>
+
+        <a href="index.html">Back to Home</a>
+
+    </header>
+
+    <!-- AUTHENTICATION SECTION -->
+    <main class="auth-section">
+
+        <div class="auth-container">
+
+            <!-- HEADING -->
+            <div class="auth-heading">
+
+                <p>WELCOME TO SEIA</p>
+
+                <h1 id="auth-title">
+                    Welcome Back.
+                </h1>
+
+                <span id="auth-description">
+                    Sign in to access your account.
+                </span>
+
+            </div>
+
+            <!-- LOGIN / SIGN UP TABS -->
+            <div class="auth-tabs">
+
+                <button
+                    id="login-tab"
+                    class="active"
+                    type="button">
+                    Login
+                </button>
+
+                <button
+                    id="signup-tab"
+                    type="button">
+                    Sign Up
+                </button>
+
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="login-form">
+
+                <label for="login-email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="login-password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" class="auth-submit">
+                    Login to Account
+                </button>
+
+            </form>
+
+            <!-- SIGN UP FORM -->
+            <form id="signup-form" hidden>
+
+                <label for="signup-name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="signup-name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="signup-email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="signup-email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="signup-password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="signup-password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button type="submit" class="auth-submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <!-- AUTHENTICATION MESSAGE -->
+            <p id="auth-message" role="status"></p>
+
+            <p class="auth-footer">
+                By continuing, you agree to use SEIA responsibly.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- AUTHENTICATION JAVASCRIPT -->
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>

@@ -1,4 +1,11 @@
 
+
+/* =========================================
+   SEIA TYPOGRAPHY IMPORTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,700&family=EB+Garamond:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
 /* =========================================
    01. UNIVERSAL RESET
 ========================================= */
@@ -1538,6 +1545,690 @@ body.dark-mode {
     .about-specialties span {
         font-size: 11px;
         padding: 10px 15px;
+    }
+
+}
+
+
+/* =========================================
+   24. SEIA NEW VISUAL IDENTITY
+========================================= */
+
+/* TYPOGRAPHY VARIABLES */
+
+:root {
+    --font-brand: 'Montserrat', sans-serif;
+    --font-heading: 'Fraunces', serif;
+    --font-body: 'EB Garamond', serif;
+    --font-accent: 'Bodoni Moda', serif;
+
+    /* LIGHT MODE GRADIENT COLORS */
+    --glow-purple: rgba(137, 91, 190, 0.16);
+    --glow-gold: rgba(204, 163, 91, 0.18);
+}
+
+/* DARK MODE GRADIENT COLORS */
+
+body.dark-mode {
+    --glow-purple: rgba(126, 75, 190, 0.22);
+    --glow-gold: rgba(205, 160, 79, 0.13);
+}
+
+
+/* =========================================
+   25. PURPLE AND GOLD EDGE BACKGROUND
+========================================= */
+
+body {
+    background-color: var(--bg-color);
+
+    background-image:
+        radial-gradient(
+            ellipse at top left,
+            var(--glow-purple),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at top right,
+            var(--glow-gold),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at bottom left,
+            var(--glow-gold),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at bottom right,
+            var(--glow-purple),
+            transparent 38%
+        );
+
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================================
+   26. BRAND NAME - MONT BOLD
+========================================= */
+
+.logo,
+.seia-profile-logo {
+    font-family: var(--font-brand);
+    font-weight: 800;
+    letter-spacing: -0.09em;
+}
+
+.brand-description,
+.seia-profile-label {
+    font-family: var(--font-brand);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+}
+
+
+/* =========================================
+   27. FRAUNCES HEADINGS
+========================================= */
+
+.hero h1,
+.works h2,
+#about h2,
+#contact h2,
+.project-section h1,
+.project-section h2,
+.category-card h3,
+.category-info h3,
+.project-details h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+}
+
+
+/* =========================================
+   28. BODY TYPOGRAPHY
+========================================= */
+
+body,
+.hero-description,
+.works > p,
+.project-section > p,
+.about-description,
+#contact > p,
+.project-details > p:not(.project-category),
+.category-card p {
+    font-family: var(--font-body);
+    font-weight: 400;
+}
+
+.hero-description {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.about-description,
+#contact > p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.category-card p,
+.project-details > p:not(.project-category) {
+    font-size: 16px;
+}
+
+
+/* =========================================
+   29. BODONI ACCENT TYPOGRAPHY
+========================================= */
+
+.eyebrow,
+.project-category,
+.hero-bottom,
+.text-link {
+    font-family: var(--font-accent);
+    font-weight: 500;
+}
+
+.seia-profile-description {
+    font-family: var(--font-accent);
+    font-size: 18px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+
+/* =========================================
+   30. NAVIGATION TYPOGRAPHY
+========================================= */
+
+.navigation a,
+#theme-toggle {
+    font-family: var(--font-brand);
+    font-weight: 500;
+}
+
+
+/* =========================================
+   31. CATEGORY CARD REFINEMENT
+========================================= */
+
+.category-card {
+    border-radius: 14px;
+
+    background-color: var(--card-color);
+
+    backdrop-filter: blur(10px);
+}
+
+.category-card h3 {
+    font-size: clamp(28px, 3vw, 42px);
+}
+
+
+/* =========================================
+   32. ABOUT AND CONTACT TYPOGRAPHY
+========================================= */
+
+#about h2,
+#contact h2 {
+    font-size: clamp(42px, 6vw, 75px);
+}
+
+
+/* =========================================
+   33. FOOTER TYPOGRAPHY
+========================================= */
+
+footer {
+    font-family: var(--font-brand);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+
+/* =========================================
+   34. MOBILE FONT ADJUSTMENTS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .category-card h3 {
+        font-size: 29px;
+    }
+
+    .about-description,
+    #contact > p {
+        font-size: 17px;
+    }
+
+    .seia-profile-description {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================
+   35. SEIA PLAYFUL LOGO ANIMATION
+========================================= */
+
+/* IDLE ANIMATION */
+.logo,
+.seia-profile-logo {
+    display: inline-block;
+    transform-origin: center;
+    animation: seiaLogoIdle 3.5s ease-in-out infinite;
+    cursor: pointer;
+    will-change: transform;
+}
+
+/* GENTLE FLOATING MOVEMENT */
+@keyframes seiaLogoIdle {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-5px) rotate(-1deg);
+    }
+}
+
+/* HOVER ANIMATION */
+.logo:hover,
+.seia-profile-logo:hover {
+    animation: seiaLogoHover 650ms ease-in-out;
+}
+
+/* PLAYFUL HOVER MOVEMENT */
+@keyframes seiaLogoHover {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    30% {
+        transform: scale(1.12) rotate(-5deg);
+    }
+
+    55% {
+        transform: scale(0.95) rotate(4deg);
+    }
+
+    80% {
+        transform: scale(1.06) rotate(-2deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+.logo:focus-visible,
+.seia-profile-logo:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 8px;
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    .logo,
+    .seia-profile-logo {
+        animation: none;
+    }
+
+    .logo:hover,
+    .seia-profile-logo:hover {
+        animation: none;
+    }
+}
+
+
+/* =========================================
+   36. SEIA AUTHENTICATION & ACCOUNT DESIGN
+========================================= */
+
+.auth-page {
+    min-height: 100vh;
+}
+
+/* AUTHENTICATION HEADER */
+
+.auth-page .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 85px;
+    padding: 0 6%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.auth-page .site-header .logo {
+    font-size: 32px;
+}
+
+.auth-page .site-header .navigation {
+    display: none;
+}
+
+.auth-page .site-header > a:last-child {
+    color: var(--text-color);
+    font-family: var(--font-brand);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* AUTHENTICATION BACKGROUND */
+
+.auth-section,
+.account-section {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 130px 20px 70px;
+
+    background:
+        radial-gradient(
+            ellipse at top left,
+            var(--glow-purple),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at bottom right,
+            var(--glow-gold),
+            transparent 40%
+        ),
+        var(--bg-color);
+}
+
+/* AUTHENTICATION CONTAINER */
+
+.auth-container,
+.account-container {
+    width: 100%;
+    max-width: 510px;
+
+    padding: 45px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 22px;
+
+    background: var(--card-color);
+    color: var(--text-color);
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+/* AUTHENTICATION HEADING */
+
+.auth-heading {
+    margin-bottom: 30px;
+}
+
+.auth-heading p,
+.account-eyebrow {
+    font-family: var(--font-brand);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--secondary-color);
+}
+
+.auth-heading h1,
+.account-container h1 {
+    margin: 12px 0;
+
+    font-family: var(--font-heading);
+    font-size: clamp(35px, 6vw, 48px);
+    font-weight: 700;
+}
+
+.auth-heading span,
+.account-description {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--secondary-color);
+}
+
+/* LOGIN / SIGN UP TABS */
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 28px;
+    padding: 5px;
+
+    border-radius: 12px;
+    background: rgba(130, 100, 160, 0.09);
+}
+
+.auth-tabs button {
+    flex: 1;
+    padding: 13px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: transparent;
+    color: var(--text-color);
+
+    font-family: var(--font-brand);
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.auth-tabs button.active {
+    background: var(--secondary-color);
+    color: white;
+}
+
+/* LOGIN AND SIGN UP FORMS */
+
+#login-form,
+#signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Hide only forms intentionally marked as hidden */
+
+#login-form[hidden],
+#signup-form[hidden] {
+    display: none !important;
+}
+
+#login-form label,
+#signup-form label {
+    margin-top: 10px;
+
+    font-family: var(--font-brand);
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--text-color);
+}
+
+#login-form input,
+#signup-form input {
+    width: 100%;
+    min-height: 48px;
+
+    padding: 15px 16px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    outline: none;
+
+    background: var(--bg-color);
+    color: var(--text-color);
+
+    font-family: var(--font-body);
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+#login-form input:focus,
+#signup-form input:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(150, 110, 190, 0.12);
+}
+
+/* SUBMIT BUTTON */
+
+.auth-submit {
+    width: 100%;
+    margin-top: 20px;
+    padding: 16px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        110deg,
+        #7650a6,
+        #b18b4b
+    );
+
+    color: white;
+
+    font-family: var(--font-brand);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.auth-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(120, 80, 160, 0.25);
+}
+
+/* AUTHENTICATION MESSAGES */
+
+#auth-message {
+    min-height: 22px;
+    margin-top: 18px;
+
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.auth-footer {
+    margin-top: 25px;
+
+    font-family: var(--font-body);
+    font-size: 13px;
+
+    opacity: 0.65;
+    text-align: center;
+}
+
+/* ACCOUNT DETAILS */
+
+.account-container {
+    max-width: 650px;
+}
+
+.account-container h1 {
+    line-height: 1.2;
+}
+
+.account-details {
+    margin-top: 35px;
+    padding: 25px;
+
+    border-radius: 15px;
+    background: var(--card-color);
+}
+
+.account-details h2 {
+    margin-bottom: 20px;
+    font-family: var(--font-heading);
+    font-size: 23px;
+}
+
+.account-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.account-detail:last-child {
+    border-bottom: none;
+}
+
+.account-detail span {
+    font-family: var(--font-brand);
+    font-size: 11px;
+    letter-spacing: 1px;
+    opacity: 0.65;
+}
+
+.account-detail strong {
+    font-family: var(--font-body);
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.account-home {
+    display: inline-block;
+    margin-top: 25px;
+
+    font-family: var(--font-brand);
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+/* =========================================
+   37. LOGIN BUTTON
+========================================= */
+
+.login-link {
+    display: inline-block;
+    padding: 10px 18px;
+
+    border: 1px solid var(--secondary-color);
+    border-radius: 30px;
+
+    color: var(--secondary-color);
+
+    font-family: var(--font-brand);
+    font-size: 12px;
+    font-weight: 800;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.login-link:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   38. AUTHENTICATION RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .auth-page .site-header {
+        height: 70px;
+        padding: 0 20px;
+    }
+
+    .auth-page .site-header .logo {
+        font-size: 25px;
+    }
+
+    .auth-section,
+    .account-section {
+        padding: 110px 15px 50px;
+    }
+
+    .auth-container,
+    .account-container {
+        padding: 28px 22px;
+    }
+
+    .auth-heading h1,
+    .account-container h1 {
+        font-size: 36px;
     }
 
 }

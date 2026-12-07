@@ -37,6 +37,11 @@
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
 
+            <!-- LOGIN / SIGN UP -->
+            <a href="login.html" class="login-link">
+                Login / Sign Up
+            </a>
+
             <button id="theme-toggle" type="button">
                 Dark Mode
             </button>
@@ -155,7 +160,9 @@
             <div class="category-container">
 
                 <!-- MAGAZINE -->
-                <a href="magazine.html" class="category-card">
+                <a href="magazine.html" 
+                class="category-card"
+                data-requires-auth>
 
                     <div class="category-info">
                         <h3>Magazine</h3>
@@ -173,7 +180,9 @@
 
 
                 <!-- POSTER -->
-                <a href="poster.html" class="category-card">
+                <a href="poster.html" 
+                class="category-card"
+                data-requires-auth>
 
                     <div class="category-info">
                         <h3>Poster</h3>
@@ -191,7 +200,9 @@
 
 
                 <!-- ADVERTISING -->
-                <a href="advertising.html" class="category-card">
+                <a href="advertising.html"
+                class="category-card"
+                data-requires-auth>
 
                     <div class="category-info">
                         <h3>Advertising</h3>
@@ -209,7 +220,9 @@
 
 
                 <!-- OTHER WORKS -->
-                <a href="others.html" class="category-card">
+                <a href="others.html"  
+                class="category-card"
+                data-requires-auth>
 
                     <div class="category-info">
                         <h3>Others</h3>
@@ -230,65 +243,65 @@
         </section>
 
 
-            <!-- ===================================
-                05.3 ABOUT SECTION
-            ==================================== -->
+        <!-- ===================================
+             05.3 ABOUT SECTION
+        ==================================== -->
 
-            <section id="about">
+        <section id="about">
 
-                <p class="eyebrow">GET TO KNOW US</p>
+            <p class="eyebrow">GET TO KNOW US</p>
 
-                <h2>About SEIA</h2>
+            <h2>About SEIA</h2>
 
-                <p class="about-description">
-                    SEIA is an independent creative design studio
-                    focused on turning ideas into meaningful
-                    visual experiences.
-                </p>
+            <p class="about-description">
+                SEIA is an independent creative design studio
+                focused on turning ideas into meaningful
+                visual experiences.
+            </p>
 
-                <p class="about-description">
-                    From editorial and magazine layouts to posters,
-                    advertising materials, and other creative works,
-                    we explore different ways to communicate ideas
-                    through design.
-                </p>
+            <p class="about-description">
+                From editorial and magazine layouts to posters,
+                advertising materials, and other creative works,
+                we explore different ways to communicate ideas
+                through design.
+            </p>
 
-                <p class="about-description">
-                    We believe that every design has a purpose.
-                    Through thoughtful compositions, creative
-                    concepts, and attention to detail, SEIA aims
-                    to create visuals that communicate, inspire,
-                    and leave a lasting impression.
-                </p>
+            <p class="about-description">
+                We believe that every design has a purpose.
+                Through thoughtful compositions, creative
+                concepts, and attention to detail, SEIA aims
+                to create visuals that communicate, inspire,
+                and leave a lasting impression.
+            </p>
 
-                <div class="about-specialties">
+            <div class="about-specialties">
 
-                    <span>Editorial Design</span>
-                    <span>Poster Design</span>
-                    <span>Advertising</span>
-                    <span>Visual Communication</span>
+                <span>Editorial Design</span>
+                <span>Poster Design</span>
+                <span>Advertising</span>
+                <span>Visual Communication</span>
 
-                </div>
+            </div>
 
-            </section>
+        </section>
 
 
-            <!-- ===================================
-                05.4 CONTACT SECTION
-            ==================================== -->
+        <!-- ===================================
+             05.4 CONTACT SECTION
+        ==================================== -->
 
-            <section id="contact">
+        <section id="contact">
 
-                <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+            <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
 
-                <h2>Let's Work Together</h2>
+            <h2>Let's Work Together</h2>
 
-                <p>
-                    Have an idea you'd like to bring to life?
-                    Let's create something meaningful together.
-                </p>
+            <p>
+                Have an idea you'd like to bring to life?
+                Let's create something meaningful together.
+            </p>
 
-            </section>
+        </section>
 
     </main>
 
@@ -431,6 +444,8 @@
     ==================================== -->
 
     <script src="script.js"></script>
+
+    <script type="module" src="auth-guard.js"></script>
 
 </body>
 
